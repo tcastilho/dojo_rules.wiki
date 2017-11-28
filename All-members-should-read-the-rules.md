@@ -1,1 +1,0 @@
-[deadlyvipers organization](https://github.com/deadlyvipers)
